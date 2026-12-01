@@ -6,8 +6,8 @@
 #
 # Chay bang PowerShell 64-bit, Run as administrator. Nen de user bi nhiem dang dang nhap; cac user khac
 # script tu nap NTUSER.DAT de quet. Cam tat ca USB / ket noi o mang lien quan truoc khi chay.
-#   powershell -ExecutionPolicy Bypass -File C:\RaSoat\RaSoat_system3.ps1 -List
-#   powershell -ExecutionPolicy Bypass -File C:\RaSoat\RaSoat_system3.ps1 -CleanUp
+#   powershell -ExecutionPolicy Bypass -File C:\RaSoat\IR_system3.ps1 -List
+#   powershell -ExecutionPolicy Bypass -File C:\RaSoat\IR_system3.ps1 -CleanUp
 
 [CmdletBinding(DefaultParameterSetName = 'List')]
 param(
